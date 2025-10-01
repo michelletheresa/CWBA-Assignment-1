@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Tabs</title>
+</head>
+<body style="font-family: Arial, Helvetica, sans-serif; padding:20px;">
+  <h1 style="margin-bottom:8px;">My Tabs</h1>
+  <div id="tabs">
+    <button onclick="showTab('tab1')" style="margin-right:6px; padding:8px; border-radius:6px;">Tab 1</button><button onclick="showTab('tab2')" style="margin-right:6px; padding:8px; border-radius:6px;">Tab 2</button><button onclick="showTab('tab3')" style="margin-right:6px; padding:8px; border-radius:6px;">Tab 3</button>
+  </div>
+  <div id="content" style="margin-top:16px; padding:12px; border:1px solid #ccc; border-radius:6px;">Content will appear here</div>
+
+  <script>
+    function showTab(id){
+      const content = document.getElementById('content');
+      content.innerText = 'You opened ' + id;
+    }
+  </script>
+</body>
+</html>
